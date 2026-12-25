@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="utf-8">
+<title>极简时钟</title>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#0b0f16;color:#e8eef7;
+font-family:"Microsoft YaHei UI","Segoe UI",sans-serif}
+.wrap{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center}
+#time{font-size:17vmin;font-weight:200;letter-spacing:.04em;line-height:1}
+#date{margin-top:2.2vmin;font-size:3.2vmin;color:#8fa3bd;letter-spacing:.35em}
+#bar{margin-top:4vmin;width:34vmin;height:3px;background:#1c2735;border-radius:2px;overflow:hidden}
+#fill{height:100%;background:#10b981;width:0}</style></head><body>
+<div class="wrap"><div id="time">--:--</div><div id="date"></div>
+<div id="bar"><div id="fill"></div></div></div>
+<script>
+const weeks=['星期日','星期一','星期二','星期三','星期四','星期五','星期六'];
+function tick(){const d=new Date(),p=n=>String(n).padStart(2,'0');
+  document.getElementById('time').textContent=p(d.getHours())+':'+p(d.getMinutes());
+  document.getElementById('date').textContent=
+    d.getFullYear()+' 年 '+(d.getMonth()+1)+' 月 '+d.getDate()+' 日 · '+weeks[d.getDay()];
+  document.getElementById('fill').style.width=(d.getSeconds()/60*100)+'%';}
+tick();setInterval(tick,1000);
+</script></body></html>

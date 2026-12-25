@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="utf-8">
+<title>渐变流光</title>
+<style>html,body{margin:0;height:100%;overflow:hidden}
+body{background:linear-gradient(120deg,#0f2027,#203a43,#2c5364,#1a2a6c,#0f2027);
+background-size:300% 300%;animation:flow 24s ease infinite}
+@keyframes flow{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;mix-blend-mode:screen}
+.b1{width:46vw;height:46vw;background:#1e90ff;left:-8vw;top:-14vw;animation:drift1 26s ease-in-out infinite alternate}
+.b2{width:38vw;height:38vw;background:#00c9a7;right:-6vw;bottom:-12vw;animation:drift2 32s ease-in-out infinite alternate}
+.b3{width:26vw;height:26vw;background:#7b5cff;left:38vw;top:34vh;animation:drift1 38s ease-in-out infinite alternate-reverse}
+@keyframes drift1{from{transform:translate(0,0)}to{transform:translate(9vw,7vh)}}
+@keyframes drift2{from{transform:translate(0,0)}to{transform:translate(-8vw,-9vh)}}
+</style></head><body><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></body></html>
