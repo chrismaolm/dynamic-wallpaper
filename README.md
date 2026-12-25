@@ -1,6 +1,6 @@
 # dynamic-wallpaper
 
-Windows 桌面动态壁纸工具（C++ 原生版）。把 HTML、图片、视频设为桌面壁纸，也可设为锁屏壁纸；自带管理器界面，预览、切换、一键应用。
+Windows 桌面动态壁纸工具（C++ 原生版）。把 HTML（展现动态网页效果）、图片、视频设为桌面壁纸，也可设为锁屏壁纸；自带管理器界面，预览、切换、一键应用。
 <img width="3945" height="864" alt="image" src="https://github.com/user-attachments/assets/f9fe5a60-20be-4c53-8677-01db40e5d136" />
 
 ## 特点
